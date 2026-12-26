@@ -1,0 +1,3 @@
+{"id":"delivery","reply":"ऑर्डर 3 दिन में आएगा।","require":["3 दिन"],"forbid":["आज ही"]}
+{"id":"support","reply":"Contact our support team.","require":["Support"],"max_chars":40}
+{"id":"refund","reply":"We can review your request.","forbid":["guaranteed refund"]}
